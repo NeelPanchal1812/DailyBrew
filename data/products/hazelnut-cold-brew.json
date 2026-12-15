@@ -1,0 +1,40 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "pack": "200 ml × 6 pack",
+  "tagline": "Toasted hazelnut, slow-steeped coffee.",
+  "description": "Our 18-hour cold brew blended with roasted hazelnut. Sweet and nutty, with a smooth finish.",
+  "price": 580,
+  "mrp": 650,
+  "rating": 4.6,
+  "reviewCount": 862,
+  "theme": { "can": "#5b3a1e", "label": "#e8c28a", "liquid": "#7a4c26" },
+  "gallery": [
+    { "view": "single", "alt": "Single Hazelnut Cold Brew can" },
+    { "view": "pack", "alt": "Pack of six Hazelnut Cold Brew cans" },
+    { "view": "splash", "alt": "Hazelnut Cold Brew poured over ice" }
+  ],
+  "benefits": [
+    { "icon": "coffee", "title": "Dessert-like, without the dessert", "text": "Natural hazelnut flavour makes it sweet and rich with very little sugar." },
+    { "icon": "zap", "title": "Smooth, steady energy", "text": "About 75 mg of caffeine per can for a gentle lift." },
+    { "icon": "snowflake", "title": "Always ready to drink", "text": "Cold-steeped, so no brewing and no waiting. Just chill and pour." }
+  ],
+  "ingredients": ["Cold-brewed Arabica coffee (steeped 18 hours)", "Filtered water", "Natural hazelnut flavour", "Natural cane sugar (3 g per can)"],
+  "serve": [
+    "Chill the can for at least 2 hours.",
+    "Pour over ice and stir once.",
+    "Top with frothed milk for a hazelnut latte.",
+    "Best consumed within 24 hours of opening."
+  ],
+  "faqs": [
+    { "q": "Is the hazelnut flavour natural?", "a": "Yes. We use natural hazelnut flavour with no artificial colours." },
+    { "q": "Does it contain nuts?", "a": "The flavour is derived from hazelnut, so it is not suitable for people with nut allergies." },
+    { "q": "How sweet is it?", "a": "It has 3 g of natural cane sugar per can. It tastes sweet from the hazelnut, not from sugar." },
+    { "q": "Can I warm it up?", "a": "You can, but it tastes best cold. For a warm drink, heat it gently and do not boil." }
+  ],
+  "reviews": [
+    { "name": "Neha R.", "city": "Pune", "rating": 5, "title": "Cannot stop at one", "text": "Nutty and smooth. With oat milk it tastes like a cafe hazelnut latte." },
+    { "name": "Kabir T.", "city": "Hyderabad", "rating": 4, "title": "Lovely aroma", "text": "The hazelnut is balanced and not too sweet. Perfect for evenings." },
+    { "name": "Ananya D.", "city": "Kolkata", "rating": 5, "title": "Gifted it, they loved it", "text": "The pack looks great and the coffee is even better." }
+  ]
+}

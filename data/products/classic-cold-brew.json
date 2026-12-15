@@ -1,0 +1,40 @@
+{
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "pack": "200 ml × 6 pack",
+  "tagline": "Smooth, bold and ready when you are.",
+  "description": "Slow-steeped for 18 hours and served ice cold. Low acidity, deep chocolatey notes, no bitterness.",
+  "price": 540,
+  "mrp": 600,
+  "rating": 4.7,
+  "reviewCount": 1284,
+  "theme": { "can": "#3a2115", "label": "#f0a03c", "liquid": "#5a3420" },
+  "gallery": [
+    { "view": "single", "alt": "Single Classic Cold Brew can" },
+    { "view": "pack", "alt": "Pack of six Classic Cold Brew cans" },
+    { "view": "splash", "alt": "Classic Cold Brew poured over ice" }
+  ],
+  "benefits": [
+    { "icon": "zap", "title": "Smooth, steady energy", "text": "About 80 mg of caffeine per can for a clean lift without the jitters." },
+    { "icon": "droplets", "title": "Low acidity", "text": "Cold steeping keeps the taste mellow and gentle on your stomach." },
+    { "icon": "leaf", "title": "Clean and simple", "text": "Just coffee and water. No preservatives and no artificial flavours." }
+  ],
+  "ingredients": ["Cold-brewed Arabica coffee (steeped 18 hours)", "Filtered water", "Natural cane sugar (1.5 g per can)"],
+  "serve": [
+    "Chill the can for at least 2 hours, or serve straight from the fridge.",
+    "Shake gently and pour over a glass full of ice.",
+    "Enjoy as it is, or add a splash of milk or a slice of orange.",
+    "Best consumed within 24 hours of opening."
+  ],
+  "faqs": [
+    { "q": "How much caffeine is in each can?", "a": "Each 200 ml can has roughly 80 mg of caffeine, about the same as a regular cup of coffee." },
+    { "q": "Does it contain added sugar?", "a": "Only 1.5 g of natural cane sugar per can, just enough to round off the flavour." },
+    { "q": "How long does it stay fresh?", "a": "Unopened cans stay fresh for 9 months. Once opened, keep refrigerated and drink within 24 hours." },
+    { "q": "Do I need to refrigerate it before opening?", "a": "No. Store it in a cool, dry place. It tastes best chilled." }
+  ],
+  "reviews": [
+    { "name": "Aarav M.", "city": "Bengaluru", "rating": 5, "title": "My new morning habit", "text": "Smooth with no bitterness. I stock a pack every month now." },
+    { "name": "Priya S.", "city": "Mumbai", "rating": 5, "title": "Better than cafe cold brew", "text": "Tastes like a proper slow-steeped coffee. Great over ice with a little milk." },
+    { "name": "Rohan K.", "city": "Delhi", "rating": 4, "title": "Great for work days", "text": "Easy to carry and keeps me focused. I'd love a bigger pack." }
+  ]
+}

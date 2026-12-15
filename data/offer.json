@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "label": "LIMITED TIME OFFER",
+  "headline": "BREW MORE. SAVE MORE.",
+  "discount": "15% OFF",
+  "message": "Use coupon code BREW15 at checkout.",
+  "code": "BREW15",
+  "startDate": "2026-12-01T00:00:00+05:30",
+  "endDate": "2026-12-31T23:59:59+05:30"
+}
